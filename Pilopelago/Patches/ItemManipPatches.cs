@@ -22,7 +22,6 @@ public static class ItemManipPatches
             return false;
         }
         if (value is 1674208609) value = 1;
-        Core.Log.Msg($"Set key [{key}] to [{value}]");
         return true;
     }
 }

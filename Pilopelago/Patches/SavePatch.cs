@@ -86,7 +86,6 @@ public static class SavePatch
     public static bool DeleteKeyOverride(string key)
     {
         GetData();
-        Core.Log.Msg($"Delete Key: [{key}]");
         Data.Remove(key);
         return false;
     }
@@ -95,7 +94,6 @@ public static class SavePatch
     public static bool DeleteAllOverride()
     {
         GetData();
-        // Core.Log.Error("WTF? THIS IS CALLED????? WHY PILO WHY??? [DeleteAll]");
         return false;
     }
 

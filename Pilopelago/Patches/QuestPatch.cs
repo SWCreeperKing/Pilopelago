@@ -3,7 +3,7 @@ using Pilopelago.CopyPastas;
 
 namespace Pilopelago.Patches;
 
-[PatchAll]
+// [PatchAll]
 public static class QuestPatch
 {
     [HarmonyPatch(typeof(QuestManager), "StartNewQuest"), HarmonyPrefix]
