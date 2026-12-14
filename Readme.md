@@ -32,11 +32,6 @@ Help support me, this and future projects on [Patreon](https://www.patreon.com/c
 
 ---
 
-### Multiplayer
-- Does not work
-
----
-
 # Tools:
 
 - Melon Loader (obv)
